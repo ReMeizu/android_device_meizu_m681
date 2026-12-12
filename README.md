@@ -42,4 +42,4 @@ brunch m681
 `M681_KERNEL_SOURCE_OVERRIDE` or `M681_M6GRAFT_KERNEL_SOURCE` pointing to the
 3.18.140 kernel source and uses `m681_sfos_defconfig`.
 
-More information: [ReMeizu](https://github.com/nomorecoolnicknames/remeizu).
+More information: [ReMeizu](https://github.com/ReMeizu).
