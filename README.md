@@ -41,4 +41,4 @@ breakfast m681
 brunch m681
 ```
 
-More information: [ReMeizu](https://github.com/nomorecoolnicknames/remeizu).
+More information: [ReMeizu](https://github.com/ReMeizu).
